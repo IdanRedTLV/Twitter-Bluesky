@@ -754,6 +754,9 @@ importers:
       '@lingui/cli':
         specifier: ^5.9.2
         version: 5.9.5(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+      '@meet-eleanor/session-recorder':
+        specifier: 0.1.5
+        version: 0.1.5
       '@react-native/babel-preset':
         specifier: 0.88.1
         version: 0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
@@ -2854,6 +2857,9 @@ packages:
       babel-plugin-macros:
         optional: true
 
+  '@meet-eleanor/session-recorder@0.1.5':
+    resolution: {integrity: sha512-BgLyn/iznwXQ/rumxFUBa04m68j27mN097+CBUK4CEwCPys6ssXn7yzuIpM6fUQ3RPYd8eCdPqXxn91gWyjt7Q==}
+
   '@messageformat/parser@5.1.1':
     resolution: {integrity: sha512-3p0YRGCcTUCYvBKLIxtDDyrJ0YijGIwrTRu1DT8gIviIDZru8H23+FkY6MJBzM1n9n20CiM4VeDYuBsrrwnLjg==}
 
@@ -4131,6 +4137,7 @@ packages:
   '@sentry/cli@2.58.6':
     resolution: {integrity: sha512-baBcNPLLfUi9WuL+Tpri9BFaAdvugZIKelC5X0tt0Zdy+K0K+PCVSrnNmwMWU/HyaF/SEv6b6UHnXIdqanBlcg==}
     engines: {node: '>= 10'}
+    deprecated: Use the sentry package instead.
     hasBin: true
 
   '@sentry/cli@3.7.0':
@@ -12479,6 +12486,8 @@ snapshots:
       react: 19.3.0
     optionalDependencies:
       '@lingui/babel-plugin-lingui-macro': 5.9.5(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+
+  '@meet-eleanor/session-recorder@0.1.5': {}
 
   '@messageformat/parser@5.1.1':
     dependencies:

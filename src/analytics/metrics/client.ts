@@ -1,6 +1,7 @@
 import {onAppStateChange} from '#/lib/appState'
 import {isNetworkError} from '#/lib/strings/errors'
 import {Logger} from '#/logger'
+import {mirrorMetricToEleanorRecorder} from '#/analytics/eleanorRecorder'
 import * as env from '#/env'
 
 type Event<M extends Record<string, any>> = {
@@ -67,6 +68,7 @@ export class MetricsClient<M extends Record<string, any>> {
       metadata,
     }
     this.queue.push(e)
+    mirrorMetricToEleanorRecorder(e.event as string, e.payload)
 
     logger.debug(`event: ${e.event as string}`, e)
 
