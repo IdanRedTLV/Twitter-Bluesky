@@ -143,3 +143,8 @@ docs/superpowers/
 .pnpm-store/
 
 .argent
+
+# Eleanor flow recorder
+.eleanor/recorder-profile
+.eleanor/recordings
+.eleanor/node_modules
